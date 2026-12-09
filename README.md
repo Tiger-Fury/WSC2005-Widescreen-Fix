@@ -16,7 +16,7 @@ Source/build.cmd builds the plugin and runs synthetic tests using Visual Studio 
 - CPU: Intel(R) Core(TM) i9-14900KF.
 - World Snooker Championship 2005 retail PC v1.0, 32-bit executable, native Direct3D 8.
 - Tested wsc2005.exe SHA-256: 3bbf46343dba9dbe7244c9e602600710c6c5dcca4076f40f74afd024d4459257.
-- The test used SafeDiscShim 0.9.0 and the original disc. The supplied WSC2005-SafeDiscShim.cmd sets the RedirectDrvMgt compatibility layer for the launch. SafeDiscShim is a separate prerequisite.
+- The test used [SafeDiscShim 0.9.0](https://github.com/RibShark/SafeDiscShim/releases/tag/v0.9.0) and the original disc. The supplied WSC2005-SafeDiscShim.cmd sets the RedirectDrvMgt compatibility layer for the launch. SafeDiscShim is a separate prerequisite.
 - The game lists display modes reported by the driver. Aiming and mouse alignment passed user testing across the modes tried.
 
 ## Gameplay screenshot
